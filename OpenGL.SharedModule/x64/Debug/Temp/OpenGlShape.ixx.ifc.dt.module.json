@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\Temp\\OpenGlShape.obj",
+            "outputs": [
+                "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\Temp\\OpenGlShape.ixx.ifc.dt.module.json",
+                "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\Temp\\OpenGlShape.ixx.ifc.dt.d.json",
+                "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\Temp\\OpenGlShape.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "OpenGlShape",
+                    "source-path": "c:\\users\\asus\\onedrive\\desktop\\solar system\\opengl.sharedmodule\\src\\abstraction\\openglshape.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

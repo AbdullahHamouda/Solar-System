@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\Temp\\SharedModule.ixx.obj",
+            "outputs": [
+                "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\OpenGL.SharedModule.pdb",
+                "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\Temp\\",
+                "C:\\Users\\ASUS\\OneDrive\\Desktop\\Solar System\\OpenGL.SharedModule\\x64\\Debug\\Temp\\SharedModule.ixx.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "SharedModule",
+                    "source-path": "c:\\users\\asus\\onedrive\\desktop\\solar system\\opengl.sharedmodule\\src\\abstraction\\sharedmodule.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
